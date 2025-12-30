@@ -1,2 +1,2 @@
-const base = "http://localhost:5000/api"
+const base = "https://giftydb.onrender.com/api"
 export default base
